@@ -1,0 +1,10 @@
+[
+  { "id": 1, "name": "林小明", "studentId": "2021001", "major": "计算机科学", "grade": "2021", "gpa": 3.8, "courses": [1, 2, 3], "status": "在读" },
+  { "id": 2, "name": "陈美丽", "studentId": "2021002", "major": "软件工程", "grade": "2021", "gpa": 3.6, "courses": [1, 4, 5], "status": "在读" },
+  { "id": 3, "name": "王大壮", "studentId": "2021003", "major": "计算机科学", "grade": "2021", "gpa": 3.2, "courses": [2, 3, 7], "status": "在读" },
+  { "id": 4, "name": "张晓红", "studentId": "2022001", "major": "信息技术", "grade": "2022", "gpa": 3.9, "courses": [1, 2, 4, 5], "status": "在读" },
+  { "id": 5, "name": "李建国", "studentId": "2022002", "major": "软件工程", "grade": "2022", "gpa": 2.8, "courses": [3, 6], "status": "在读" },
+  { "id": 6, "name": "赵思雨", "studentId": "2022003", "major": "计算机科学", "grade": "2022", "gpa": 4.0, "courses": [1, 2, 3, 4, 5], "status": "在读" },
+  { "id": 7, "name": "周杰文", "studentId": "2020001", "major": "数据科学", "grade": "2020", "gpa": 3.5, "courses": [7, 8], "status": "在读" },
+  { "id": 8, "name": "吴心怡", "studentId": "2020002", "major": "人工智能", "grade": "2020", "gpa": 3.7, "courses": [7, 8], "status": "在读" }
+]

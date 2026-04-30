@@ -1,0 +1,10 @@
+[
+  { "id": 1, "name": "React 前端开发", "teacher": "张教授", "credit": 3, "time": "周一 1-2节", "room": "A101", "students": 45, "status": "进行中" },
+  { "id": 2, "name": "Node.js 后端开发", "teacher": "李教授", "credit": 3, "time": "周三 3-4节", "room": "B203", "students": 38, "status": "进行中" },
+  { "id": 3, "name": "数据库原理", "teacher": "王教授", "credit": 4, "time": "周二 5-6节", "room": "C302", "students": 52, "status": "进行中" },
+  { "id": 4, "name": "计算机网络", "teacher": "赵教授", "credit": 3, "time": "周四 1-2节", "room": "A202", "students": 60, "status": "进行中" },
+  { "id": 5, "name": "操作系统", "teacher": "陈教授", "credit": 4, "time": "周五 3-4节", "room": "D101", "students": 55, "status": "进行中" },
+  { "id": 6, "name": "软件工程", "teacher": "刘教授", "credit": 3, "time": "周一 5-6节", "room": "B101", "students": 42, "status": "已结束" },
+  { "id": 7, "name": "算法设计与分析", "teacher": "黄教授", "credit": 4, "time": "周三 1-2节", "room": "A301", "students": 35, "status": "进行中" },
+  { "id": 8, "name": "机器学习导论", "teacher": "吴教授", "credit": 3, "time": "周五 1-2节", "room": "E201", "students": 30, "status": "未开始" }
+]
